@@ -1,0 +1,23 @@
+# Python
+*.pyc
+__pycache__/
+env/
+node_modules/
+dist/
+.cache/
+*.log
+
+# Bench / Frappe
+sites/*/private/files
+sites/*/private/backups
+sites/*/logs
+sites/*/sessions
+sites/*/temp
+sites/*/node_modules
+*.sqlite
+*.db
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/

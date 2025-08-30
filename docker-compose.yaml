@@ -1,0 +1,21 @@
+version: "3.9"
+
+services:
+  mariadb:
+    image: mariadb:10.6
+    container_name: frappe-mariadb
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: yourdbname
+      MYSQL_USER: yourdbuser
+      MYSQL_PASSWORD: yourdbpassword
+    ports:
+      - "3306:3306"
+    volumes:
+      - mariadb_data:/var/lib/mysql
+      - ./my.cnf:/etc/mysql/my.cnf:ro   # mount custom my.cnf
+
+volumes:
+  mariadb_data:
+

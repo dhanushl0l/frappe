@@ -1,0 +1,11 @@
+{
+ "db_host": "127.0.0.1",
+ "db_name": "yourdbname",
+ "db_password": "yourdbpassword",
+ "db_port": 3306,
+ "db_type": "mariadb",
+ "db_user": "yourdbuser",
+ "user_type_doctype_limit": {
+  "employee_self_service": 40
+ }
+}
